@@ -1,0 +1,6 @@
+{
+  "name": "Dragon Hoard & Territory",
+  "description": "A 2D top-down HTML5 Canvas game where you fly a cute dragon over a fantasy kingdom, collect treasure, outgrow rival dragons, and hide in fluffy mountain clouds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
